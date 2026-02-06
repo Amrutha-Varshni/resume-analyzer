@@ -1,0 +1,5 @@
+{
+  "Data Analyst": ["python", "sql", "excel", "pandas", "power bi", "statistics"],
+  "Frontend Developer": ["html", "css", "javascript", "react", "git"],
+  "ML Engineer": ["python", "numpy", "pandas", "scikit-learn", "tensorflow"]
+}
