@@ -18,3 +18,8 @@ An intelligent resume analysis system that evaluates skill confidence, role read
 ## Run Locally
 pip install -r requirements.txt
 streamlit run app.py
+
+## Deployment
+The application is deployed on Streamlit Cloud.
+https://resume-analyzer-hrp5ghuzkvwnxibbswx7ut.streamlit.app/
+
